@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YV English · English Essentials</title>
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:#050014;color:#fff;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}button,input,textarea{font:inherit}
+    :root{--glass:rgba(255,255,255,.07);--line:rgba(255,255,255,.13);--muted:#d8cde8;--soft:#bcaed1;--purple:#7f5af0;--purple2:#5b2ecf;--orange:#d4873f;--orange-soft:#efc18f;--green:#7bd7a2;--red:#ff9c9c}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 4% 0%,rgba(126,87,255,.3),transparent 29%),radial-gradient(circle at 96% 82%,rgba(212,135,63,.14),transparent 28%),linear-gradient(145deg,#050014,#130527)}
+    .page{width:min(980px,calc(100% - 28px));margin:14px auto}.hero,.form{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(22px);box-shadow:0 24px 70px rgba(0,0,0,.35)}
+    .hero{border-radius:30px;padding:30px 20px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:220px;height:220px;right:-70px;top:-90px;border-radius:50%;background:rgba(212,135,63,.16)}
+    .tag,.eyebrow{color:var(--orange-soft);text-transform:uppercase;letter-spacing:.22em;font-size:.68rem;font-weight:950}.tag{margin:0 0 14px}.hero h1{position:relative;font-size:clamp(3.2rem,14vw,6.8rem);line-height:.84;letter-spacing:-.08em;margin:0 0 22px}.hero h1 em{color:var(--orange)}.hero>p:last-child{color:var(--muted);max-width:700px;line-height:1.7;position:relative}
+    .form{margin-top:16px;border-radius:30px;padding:16px;background:radial-gradient(circle at top right,rgba(212,135,63,.1),transparent 34%),rgba(255,255,255,.06)}.student,.section{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.052);border-radius:24px;padding:18px}.section{margin-top:16px}.section h2{font-size:clamp(2.2rem,9vw,4rem);line-height:.92;letter-spacing:-.06em;margin:10px 0 13px}.description{color:var(--muted);line-height:1.7;margin:0 0 20px}
+    label{display:block;font-weight:850;margin:0 0 8px}.student input,textarea,.blank{width:100%;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:14px;outline:none}.student input:focus,textarea:focus,.blank:focus{border-color:rgba(212,135,63,.72);box-shadow:0 0 0 3px rgba(212,135,63,.09)}input::placeholder,textarea::placeholder{color:#b7a9cf}
+    .rules{display:grid;gap:10px}.rule{padding:16px;border-radius:19px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-top:3px solid var(--orange)}.rule span{display:block;color:var(--orange-soft);font-size:.69rem;text-transform:uppercase;letter-spacing:.13em;font-weight:900;margin-bottom:8px}.rule strong{display:block;margin-bottom:7px}.rule p{color:var(--muted);font-size:.9rem;margin:0}
+    .practice-title{border-top:1px solid rgba(255,255,255,.11);margin:22px 0 12px;padding-top:18px;font-size:1.25rem;font-weight:900}.exercises{display:grid;gap:10px}.card{padding:15px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}.line{display:flex;gap:7px;align-items:center;flex-wrap:wrap;line-height:1.8;font-weight:750}.hint{width:100%;color:var(--soft);font-style:italic;font-size:.82rem}.blank{width:120px;padding:7px 9px;border-radius:11px;text-align:center;font-weight:900;border-color:rgba(212,135,63,.35)}.check{margin-top:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.1);color:#fff;font-size:.82rem;font-weight:800;padding:9px 14px;border-radius:999px;cursor:pointer}.feedback{min-height:20px;margin-top:7px;font-size:.87rem;font-weight:850}.good{color:var(--green)}.bad{color:var(--red)}
+    .production label{margin-top:17px}.production textarea{min-height:108px;resize:vertical}.submit{width:100%;border:0;margin-top:22px;padding:17px;border-radius:18px;color:#fff;font-weight:950;cursor:pointer;background:linear-gradient(135deg,var(--purple),var(--purple2));box-shadow:0 12px 32px rgba(127,90,240,.35)}.submit:disabled{opacity:.65;cursor:wait}.note{text-align:center;color:var(--soft);font-size:.88rem}.error{text-align:center;color:var(--red);font-weight:800}.success{display:none;text-align:center;margin-top:22px;padding:42px 18px;border-radius:27px;border:1px solid rgba(255,255,255,.14);background:rgba(127,90,240,.16)}.success.show{display:block}.success h2{font-size:clamp(2.4rem,10vw,4.4rem);margin:0 0 10px}.success p{color:var(--muted)}footer{text-align:center;color:rgba(216,205,232,.65);font-size:.77rem;padding:26px}
+    @media(min-width:700px){.page{margin-top:22px}.hero{padding:46px 32px;border-radius:36px}.form{padding:26px;border-radius:36px}.student,.section{padding:26px;border-radius:28px}.rules{grid-template-columns:repeat(3,1fr)}.exercises{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+<main class="page">
+  <section class="hero">
+    <p class="tag">YV English · Grammar Review</p>
+    <h1>English<br><em>Essentials</em></h1>
+    <p>Review the future with <strong>will</strong>, the present with <strong>to be</strong>, questions with <strong>do/does</strong>, and negatives with <strong>don't/doesn't</strong>.</p>
+  </section>
+
+  <form class="form" id="practiceForm">
+    <input type="hidden" name="access_key" value="a8402fe4-57c1-4e2c-8659-203d28bef4b8">
+    <input type="hidden" name="subject" value="YV Practice — English Essentials">
+    <input type="hidden" name="from_name" value="YV English Practice">
+
+    <div class="student">
+      <label for="student_name">Student's name</label>
+      <input id="student_name" name="student_name" required placeholder="Enter your full name">
+    </div>
+
+    <div id="lessons"></div>
+
+    <section class="section production">
+      <p class="eyebrow">05 · Production</p><h2>Now it's your turn</h2>
+      <p class="description">Use complete sentences and the grammar from this review.</p>
+      <label>1. What will you do next weekend?</label><textarea name="production_1" required placeholder="Type your answer..."></textarea>
+      <label>2. Where are you now? How are you feeling?</label><textarea name="production_2" required placeholder="Type your answer..."></textarea>
+      <label>3. What do you usually do in the morning?</label><textarea name="production_3" required placeholder="Type your answer..."></textarea>
+      <label>4. What don't you like doing?</label><textarea name="production_4" required placeholder="Type your answer..."></textarea>
+    </section>
+
+    <button class="submit" id="submitButton" type="submit">Send answers ✦</button>
+    <p class="note">Your answers will be sent to Teacher Yas.</p>
+    <p class="error" id="error" role="alert"></p>
+    <section class="success" id="success"><h2>Congratulations! 💜</h2><p>Your answers were sent to Teacher Yas.</p></section>
+  </form>
+  <footer>YV English · From understanding to speaking</footer>
+</main>
+
+<script>
+const lessons=[
+ {id:'will',eyebrow:'01 · The future',title:'Future with will',description:'Use will for predictions, spontaneous decisions, promises and offers.',rules:[['Affirmative','Subject + will + verb','I will call you tonight.'],['Negative','Subject + won’t + verb','She won’t be late.'],['Interrogative','Will + subject + verb?','Will they travel next year?']],items:[['I think it ___ rain tomorrow.','will','prediction'],['Don’t worry. I ___ help you.','will','offer'],['She ___ come to the party. She is sick.',"won't|will not",'negative'],['___ you call me later?','will','question'],['They ___ forget your birthday.',"won't|will not",'negative'],['Maybe we ___ live in another country one day.','will','prediction']]},
+ {id:'to_be',eyebrow:'02 · The present',title:'Present with to be',description:'Use am, is and are to talk about identity, feelings, states and locations.',rules:[['Affirmative','Subject + am / is / are','They are at home.'],['Negative','Subject + am not / isn’t / aren’t','He isn’t tired.'],['Interrogative','Am / Is / Are + subject?','Are you ready?']],items:[['My name ___ Laura.','is','affirmative'],['We ___ from Brazil.','are','affirmative'],['I ___ not busy today.','am','negative'],['He ___ at work. He is at home.',"isn't|is not",'negative'],['___ they your classmates?','are','question'],['___ she happy with her new job?','is','question']]},
+ {id:'do_does',eyebrow:'03 · Questions',title:'Do & does',description:'Use do and does to ask questions with most verbs in the simple present.',rules:[['I / You / We / They','Do + subject + base verb?','Do you work here?'],['He / She / It','Does + subject + base verb?','Does she speak English?'],['Remember','After does, use the base verb','Does he like it? ✓']],items:[['___ you like coffee?','do','you'],['___ your brother live in New York?','does','your brother = he'],['___ they study together?','do','they'],['Where ___ she work?','does','she'],['What time ___ the movie start?','does','the movie = it'],['___ we need to bring anything?','do','we']]},
+ {id:'dont_doesnt',eyebrow:'04 · Negatives',title:"Don't & doesn't",description:"Use don't and doesn't to make negative sentences with most verbs in the simple present.",rules:[['I / You / We / They',"Subject + don’t + base verb",'We don’t eat meat.'],['He / She / It',"Subject + doesn’t + base verb",'He doesn’t drive.'],['Remember',"No -s after doesn’t",'She doesn’t work. ✓']],items:[["I ___ understand this question.","don't|do not",'I'],["She ___ drink coffee.","doesn't|does not",'she'],["My parents ___ live near me.","don't|do not",'my parents = they'],["He ___ speak French.","doesn't|does not",'he'],["We ___ work on Sundays.","don't|do not",'we'],["This phone ___ work very well.","doesn't|does not",'this phone = it']]}
+];
+
+const escapeHTML=value=>String(value).replace(/[&<>'"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#039;','"':'&quot;'}[char]));
+document.getElementById('lessons').innerHTML=lessons.map(lesson=>`<section class="section"><p class="eyebrow">${lesson.eyebrow}</p><h2>${lesson.title}</h2><p class="description">${lesson.description}</p><div class="rules">${lesson.rules.map(rule=>`<article class="rule"><span>${rule[0]}</span><strong>${rule[1]}</strong><p>${rule[2]}</p></article>`).join('')}</div><div class="practice-title">Practice</div><div class="exercises">${lesson.items.map((item,index)=>{const parts=item[0].split('___');return `<article class="card"><div class="line"><strong>${index+1}.</strong><span>${parts[0]}</span><input class="blank" name="${lesson.id}_${index+1}" data-answer="${escapeHTML(item[1])}" required><span>${parts[1]}</span><small class="hint">(${item[2]})</small></div><button class="check" type="button" onclick="checkAnswer(this)">Check answer</button><div class="feedback"></div></article>`}).join('')}</div></section>`).join('');
+
+function normalize(value){return String(value||'').toLowerCase().trim().replace(/[.,!?;:]/g,'').replace(/\s+/g,' ')}
+function checkAnswer(button){const card=button.closest('.card'),input=card.querySelector('.blank'),feedback=card.querySelector('.feedback'),answers=input.dataset.answer.split('|').map(normalize);if(answers.includes(normalize(input.value))){feedback.textContent='Correct ✦';feedback.className='feedback good'}else{feedback.textContent='Try again.';feedback.className='feedback bad'}}
+
+document.getElementById('practiceForm').addEventListener('submit',async function(event){
+  event.preventDefault();
+  const button=document.getElementById('submitButton'),error=document.getElementById('error'),success=document.getElementById('success');
+  button.disabled=true;button.textContent='Sending answers...';error.textContent='';
+  try{
+    const response=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(this)});
+    const result=await response.json();
+    if(!response.ok||!result.success)throw new Error(result.message||'Submission failed');
+    success.classList.add('show');success.scrollIntoView({behavior:'smooth'});
+  }catch(err){error.textContent='Não foi possível enviar agora. Confira sua conexão e tente novamente.'}
+  finally{button.disabled=false;button.textContent='Send answers ✦'}
+});
+</script>
+</body>
+</html>
